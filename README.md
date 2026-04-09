@@ -2,7 +2,7 @@
 <h3 align="center">Junior Software Engineer from Italy</h3>
 
 <p align="center">
-Full-stack developer with a background in languages. I build web applications with .NET, React.
+Full-stack engineer with a background in languages. I build web applications with .NET, React.
 </p>
 
 <h3>About Me</h3>
