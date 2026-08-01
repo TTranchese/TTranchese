@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Tommaso Tranchese</h1>
-<h3 align="center">Junior Software Engineer from Italy</h3>
+<h3 align="center">Software Developer from Italy</h3>
 
 <p align="center">
-Full-stack engineer with a background in languages. I build web applications with .NET, React.
+Full-stack software developer with a background in languages. I build web applications with .NET, React.
 </p>
 
 <h3>About Me</h3>
 <ul>
-  <li>Junior Full-Stack Engineer at <strong>CRIF S.p.A.</strong></li>
+  <li>Full-stack software developer at <strong>CRIF S.p.A.</strong></li>
   <li>Working on the <strong>CRIBIS X</strong> customer portal: new features, performance and bug fixes</li>
   <li>B.A. in Oriental Languages, Università degli Studi di Napoli "L'Orientale"</li>
 </ul>
