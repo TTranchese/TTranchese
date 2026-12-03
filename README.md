@@ -8,7 +8,7 @@
   <a href="https://leetcode.com/tommyno/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
-I'm a mid-level software developer at **Bluenext**, working full-stack with a stronger focus on the back end: .NET services and MS SQL on one side, Vue.js on the other. I care about code quality, performance and maintainability. Before that I spent almost three years at **CRIF** on complex B2B products. Before code, I studied Korean and Chinese at Università "L'Orientale" in Naples — so I like building bridges, between people as much as between services.
+I'm a mid-level software developer at **Bluenext**, working full-stack with a stronger focus on the back end: .NET services and MS SQL on one side, Vue.js on the other. I care about code quality, performance and maintainability. Before that I spent almost three years at **CRIF** on complex B2B products. Before code, I studied Korean and Chinese at the University of Naples "L'Orientale" — so I like building bridges, between people as much as between services.
 
 ## 💼 What I'm doing now
 
@@ -73,8 +73,8 @@ I'm a mid-level software developer at **Bluenext**, working full-stack with a st
 
 - **.NET Full Stack** — Experis Academy
 - **Java Back-End (Spring Boot)** — Develhope
-- **Apple Foundation Program** — Università "L'Orientale" (SwiftUI, app design)
-- **B.A. in Eastern Languages and Cultures (Korean & Chinese)** — Università "L'Orientale", Naples
+- **Apple Foundation Program** — University of Naples "L'Orientale" (SwiftUI, app design)
+- **B.A. in Eastern Languages and Cultures (Korean & Chinese)** — University of Naples "L'Orientale"
 
 🌍 Italian (native) · English (C1) · Korean & Chinese (A1)
 
