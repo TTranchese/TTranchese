@@ -12,10 +12,10 @@ I'm a mid-level software developer at **Bluenext**, working full-stack with a st
 
 ## 💼 What I'm doing now
 
-- **Software Developer @ Bluenext** — full-stack with a back-end focus: .NET services and APIs, MS SQL databases, and Vue.js front ends.
+- **Software Developer @ Bluenext** (since October 2026) — full-stack with a back-end focus: .NET services and APIs, MS SQL databases, and Vue.js front ends.
 - **AI-assisted development** — daily user of Copilot, Cursor and agentic tools; I also build my own tooling for them (see the Jira MCP server below).
 
-## 🏢 Previously at CRIF (2023 – 2026)
+## 🏢 Previously at CRIF (Sept 2023 – 2026)
 
 - **CRIBIS X customer portal** — evolved a React + ASP.NET portal and the .NET microservices behind it: REST APIs, report search & download, integrations with internal services.
 - **Search & event-driven back end** — designed Elasticsearch indexes for *Person* entities and built RabbitMQ workers for event-driven upserts and deletes.
