@@ -21,16 +21,19 @@ I'm a mid-level software developer at **Bluenext**, working full-stack with a st
 - **Search & event-driven back end** — designed Elasticsearch indexes for *Person* entities and built RabbitMQ workers for event-driven upserts and deletes.
 - **Agentic PFM (Young Talent Program, 2026)** — team leader and developer of a cross-division team that designed an AI-driven personal finance product for LATAM banks, from prototypes to the final pitch to the CRIF board.
 
-## 🚀 Personal projects
+## 🚀 Personal project: Ultraviolence
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Cena in Toscana**](https://github.com/TTranchese/boys-launch-break) | Pin where your friends are in Tuscany and get real restaurants, bars and pubs ranked by *driving time* — least total driving or fairest drive. Uses a bundled OpenStreetMap snapshot (~13.6k places), OSRM routing and its own colourful design system. | Next.js · React · TypeScript · Leaflet/MapLibre · OSRM |
-| [**Guitar Tutor**](https://github.com/TTranchese/guitar-tutor) | Mobile app that teaches guitar through levelled exercises, listening to what you play with live pitch detection. | React Native · Expo · TypeScript |
-| [**Jira MCP Server**](https://github.com/TTranchese/jira-mcp-server) | Model Context Protocol server that lets AI assistants (e.g. GitHub Copilot) read and work with a self-hosted Jira via personal access token, with an installer that wires up the client config. | Node.js · TypeScript · MCP SDK · Zod |
-| [**Toto Mondiale**](https://github.com/TTranchese/totomondiale) | Prediction-game engine for the World Cup: runs thousands of Monte Carlo simulations of the remaining matches to estimate each participant's chance of winning, exposed through an API. | Python · FastAPI · Pydantic |
-| [**Card Tracker**](https://github.com/TTranchese/card-tracker) | CLI to fetch and manage trading card data (Magic, Pokémon, Yu-Gi-Oh!…) from the CardTrader API, with local storage, rate limiting and batch processing. | Node.js · JavaScript · NeDB |
-| [**Task Tracker**](https://github.com/TTranchese/task-tracker) | Console task manager with JSON persistence and unit tests (roadmap.sh project). | C# · .NET |
+**Ultraviolence** is a mobile-first, turn-based arena battler for **web, iOS and Android**: I'm rebuilding a single-file HTML prototype as a real cross-platform, multiplayer game.
+
+- **Three ways to play** — hot-seat on one device, against a battle AI, or **online** between two devices: rooms with codes, lobby, draft, lineup, simultaneous hidden turns and reveal.
+- **Authoritative game server** — Node.js HTTP/WebSocket server that resolves every match, with reconnects, forfeit and rematch, disconnect countdowns, optional turn timer and rate limiting.
+- **Deterministic combat engine** — a standalone TypeScript package, covered by a parity test harness that checks it against the original prototype battle by battle.
+- **Typed monorepo** — Expo client, server, engine, shared wire protocol with runtime validation, and a JSON ruleset with its own schema.
+- **Delivery** — web client on Vercel; game server on a Linux VM with Docker Compose and Caddy (automatic HTTPS), deployed through a GitHub Actions workflow. PostgreSQL in Docker for upcoming persistence.
+
+**Stack:** TypeScript · React Native · Expo Router · Node.js · WebSocket · Vitest · Docker · Caddy · PostgreSQL · GitHub Actions · Vercel
+
+*The repository is private — happy to walk through it on request.*
 
 ## 🛠️ Tech stack
 
@@ -77,4 +80,4 @@ I'm a mid-level software developer at **Bluenext**, working full-stack with a st
 
 ## 🎸 Outside of code
 
-Guitar, video games and trading card games — which is why a few of the projects above exist.
+Guitar, video games and trading card games — which is how a game ended up being my side project.
