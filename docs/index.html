@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tommaso Tranchese — Software Developer</title>
+  <meta name="description" content="Tommaso Tranchese — mid-level software developer at Bluenext. Full-stack with a back-end focus: .NET, MS SQL, Vue.js, React." />
+  <meta property="og:title" content="Tommaso Tranchese — Software Developer" />
+  <meta property="og:description" content="Full-stack, back-end focused developer: .NET, MS SQL, Vue.js, React. Experience and side project." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23c2410c'/><text x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'>TT</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --line: #e7e1d8;
+      --accent: #c2410c;
+      --accent-soft: #fff1e8;
+      --chip: #f3efe8;
+      --shadow: 0 1px 2px rgba(28, 25, 23, .04), 0 8px 24px rgba(28, 25, 23, .06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #14110f; --surface: #1c1916; --text: #f5f1ea; --muted: #a8a29e;
+        --line: #2e2a26; --accent: #fb923c; --accent-soft: #2a1a10; --chip: #26221e;
+        --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #14110f; --surface: #1c1916; --text: #f5f1ea; --muted: #a8a29e;
+      --line: #2e2a26; --accent: #fb923c; --accent-soft: #2a1a10; --chip: #26221e;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+    @media (min-width: 640px) { .wrap { padding: 0 28px; } }
+
+    /* Nav */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(10px); border-bottom: 1px solid var(--line);
+    }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+    .logo { font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: 20px; text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 4px; }
+    .nav-links a {
+      text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500;
+      padding: 6px 10px; border-radius: 8px;
+    }
+    .nav-links a:hover { color: var(--text); background: var(--chip); }
+    @media (max-width: 560px) { .nav-links a.hide-sm { display: none; } }
+    .theme-btn {
+      border: 1px solid var(--line); background: var(--surface); color: var(--text);
+      width: 36px; height: 36px; border-radius: 10px; cursor: pointer; font-size: 16px;
+      display: grid; place-items: center; margin-left: 6px;
+    }
+
+    /* Hero */
+    header.hero { padding: 72px 0 56px; }
+    .status {
+      display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500;
+      padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent);
+    }
+    .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+    h1 {
+      font-family: Fraunces, Georgia, serif; font-weight: 700; letter-spacing: -0.02em;
+      font-size: clamp(40px, 8vw, 72px); line-height: 1.02; margin: 20px 0 16px;
+    }
+    h1 em { font-style: normal; color: var(--accent); }
+    .lede { font-size: clamp(17px, 2.4vw, 20px); color: var(--muted); max-width: 640px; margin: 0 0 28px; }
+    .lede strong { color: var(--text); font-weight: 600; }
+    .cta { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+      font-weight: 600; font-size: 15px; padding: 11px 18px; border-radius: 12px;
+      border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow);
+      transition: transform .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn svg { width: 18px; height: 18px; }
+
+    /* Sections */
+    section { padding: 56px 0; border-top: 1px solid var(--line); }
+    .eyebrow {
+      font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px;
+      color: var(--accent); letter-spacing: .04em; margin: 0 0 8px;
+    }
+    h2 { font-family: Fraunces, Georgia, serif; font-size: clamp(28px, 4.5vw, 38px); line-height: 1.15; margin: 0 0 28px; letter-spacing: -0.01em; }
+    h3 { font-size: 18px; margin: 0; line-height: 1.35; }
+
+    /* Experience timeline */
+    .timeline { display: grid; gap: 16px; }
+    .job {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+      padding: 24px; box-shadow: var(--shadow);
+    }
+    .job.current { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+    .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin-bottom: 10px; }
+    .job-org { color: var(--accent); font-weight: 600; }
+    .job-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; color: var(--muted); }
+    .job ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    .job li { margin: 4px 0; }
+    .job li strong { color: var(--text); font-weight: 600; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+    .chip {
+      font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px;
+      background: var(--chip); color: var(--text); padding: 4px 10px; border-radius: 999px;
+    }
+
+    /* Projects */
+    .grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+    @media (min-width: 720px) { .grid { grid-template-columns: 1fr 1fr; } }
+    .card {
+      display: flex; flex-direction: column; text-decoration: none;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+      padding: 22px; box-shadow: var(--shadow); transition: transform .15s ease, border-color .15s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .card .emoji { font-size: 28px; line-height: 1; margin-bottom: 14px; }
+    .card p { color: var(--muted); margin: 8px 0 0; flex: 1; font-size: 15px; }
+    .card .repo { margin-top: 14px; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; color: var(--accent); }
+    .card.featured { grid-column: 1 / -1; }
+    .card.project:hover { transform: none; border-color: var(--line); }
+    .highlights { margin: 14px 0 0; padding-left: 20px; color: var(--muted); font-size: 15px; }
+    .highlights li { margin: 6px 0; }
+    .highlights b { color: var(--text); font-weight: 600; }
+    @media (min-width: 720px) {
+      .card.featured { flex-direction: row; gap: 24px; align-items: flex-start; }
+      .card.featured .emoji { font-size: 44px; }
+    }
+
+    /* Skills */
+    .skills { display: grid; gap: 16px; grid-template-columns: 1fr; }
+    @media (min-width: 720px) { .skills { grid-template-columns: 1fr 1fr; } }
+    .skill-box { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+    .skill-box h3 { font-size: 15px; color: var(--muted); font-weight: 600; margin-bottom: 12px; }
+    .skill-box .chips { margin-top: 0; }
+    .chip.hl { background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+
+    /* About */
+    .about { display: grid; gap: 28px; grid-template-columns: 1fr; }
+    @media (min-width: 760px) { .about { grid-template-columns: 1.4fr 1fr; } }
+    .about p { color: var(--muted); margin: 0 0 14px; }
+    .facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .facts li { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; font-size: 15px; }
+    .facts b { display: block; font-size: 12px; font-family: "JetBrains Mono", ui-monospace, monospace; color: var(--accent); font-weight: 500; margin-bottom: 2px; }
+
+    footer { border-top: 1px solid var(--line); padding: 48px 0 64px; }
+    footer h2 { margin-bottom: 12px; }
+    footer p { color: var(--muted); margin: 0 0 24px; }
+    .fine { margin-top: 40px; font-size: 13px; color: var(--muted); }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn, .card { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#top">tommaso<span>.</span>dev</a>
+      <div class="nav-links">
+        <a href="#experience" class="hide-sm">Experience</a>
+        <a href="#projects">Project</a>
+        <a href="#skills" class="hide-sm">Skills</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-btn" id="theme" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <header class="hero wrap">
+      <span class="status">Software Developer @ Bluenext</span>
+      <h1>Hi, I'm Tommaso.<br />I build <em>solid back ends</em><br />and the apps on top.</h1>
+      <p class="lede">
+        Mid-level <strong>full-stack developer</strong> with a focus on the <strong>back end</strong> —
+        <strong>.NET</strong> services and <strong>MS SQL</strong>, with <strong>Vue.js</strong> and React on the front.
+        I care about clean, maintainable code that performs well. Before code, I studied Korean and Chinese.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See my side project</a>
+        <a class="btn" href="https://github.com/TTranchese" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <a class="btn" href="https://linkedin.com/in/tommaso-tranchese-806998197/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </header>
+
+    <section id="experience">
+      <div class="wrap">
+        <p class="eyebrow">// experience</p>
+        <h2>Where I've been building</h2>
+        <div class="timeline">
+          <article class="job current">
+            <div class="job-head">
+              <div><h3>Software Developer</h3><div class="job-org">Bluenext</div></div>
+              <div class="job-date">Oct 2026 — present</div>
+            </div>
+            <ul>
+              <li>Full-stack development with a <strong>back-end focus</strong>: designing and evolving .NET services and APIs.</li>
+              <li>Data modelling and queries on <strong>MS SQL Server</strong>.</li>
+              <li>Building front-end features with <strong>Vue.js</strong>.</li>
+            </ul>
+            <div class="chips"><span class="chip">.NET</span><span class="chip">C#</span><span class="chip">MS SQL</span><span class="chip">Vue.js</span></div>
+          </article>
+
+          <article class="job">
+            <div class="job-head">
+              <div><h3>Full-Stack Web Developer</h3><div class="job-org">CRIF S.p.A. — Bologna</div></div>
+              <div class="job-date">Sept 2023 — 2026</div>
+            </div>
+            <ul>
+              <li>Evolved the <strong>CRIBIS X</strong> customer portal (React + ASP.NET) and the .NET microservices behind it: REST APIs, report search &amp; download, internal integrations.</li>
+              <li>Designed <strong>Elasticsearch</strong> indexes for <em>Person</em> entities and built <strong>RabbitMQ</strong> workers for event-driven upserts and deletes.</li>
+              <li><strong>Team leader</strong> in the Young Talent Program (2026): led a cross-division team designing <em>Agentic PFM</em>, an AI-driven personal finance product for LATAM banks, presented to the CRIF board.</li>
+              <li>Code review, estimation and continuous delivery with Azure DevOps; Docker for local microservice environments.</li>
+            </ul>
+            <div class="chips"><span class="chip">ASP.NET</span><span class="chip">React</span><span class="chip">Elasticsearch</span><span class="chip">RabbitMQ</span><span class="chip">Azure DevOps</span><span class="chip">Docker</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <p class="eyebrow">// side project</p>
+        <h2>What I build after hours</h2>
+        <article class="card featured project">
+          <div class="emoji">⚔️</div>
+          <div>
+            <h3>Ultraviolence</h3>
+            <p>A mobile-first, turn-based arena battler for <strong>web, iOS and Android</strong>. I'm rebuilding a single-file HTML prototype as a real cross-platform, multiplayer game: draft your champions, set your lineup and fight in simultaneous hidden turns.</p>
+            <ul class="highlights">
+              <li><b>Three ways to play</b> — hot-seat on one device, against a battle AI, or online between two devices with room codes and a lobby.</li>
+              <li><b>Authoritative game server</b> — Node.js HTTP/WebSocket server that resolves every match, with reconnects, forfeit, rematch, turn timer and rate limiting.</li>
+              <li><b>Deterministic combat engine</b> — a standalone TypeScript package, checked battle by battle against the original prototype by a parity test harness.</li>
+              <li><b>Typed monorepo</b> — Expo client, server, engine, shared wire protocol with runtime validation and a schema-validated JSON ruleset.</li>
+              <li><b>Delivery</b> — web on Vercel; server on a Linux VM with Docker Compose and Caddy, deployed through GitHub Actions.</li>
+            </ul>
+            <div class="chips"><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Expo Router</span><span class="chip">Node.js</span><span class="chip">WebSocket</span><span class="chip">Vitest</span><span class="chip">Docker</span><span class="chip">Caddy</span><span class="chip">PostgreSQL</span><span class="chip">GitHub Actions</span><span class="chip">Vercel</span></div>
+            <span class="repo">Private repository — happy to walk through it on request.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <p class="eyebrow">// stack</p>
+        <h2>What I work with</h2>
+        <div class="skills">
+          <div class="skill-box">
+            <h3>Back end</h3>
+            <div class="chips"><span class="chip hl">C#</span><span class="chip hl">.NET 6/8/10</span><span class="chip hl">ASP.NET Web API</span><span class="chip">ASP.NET MVC</span><span class="chip">.NET Framework</span><span class="chip">Node.js</span><span class="chip">REST</span><span class="chip">Microservices</span></div>
+          </div>
+          <div class="skill-box">
+            <h3>Front end</h3>
+            <div class="chips"><span class="chip hl">Vue.js</span><span class="chip hl">TypeScript</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">JavaScript</span></div>
+          </div>
+          <div class="skill-box">
+            <h3>Data &amp; messaging</h3>
+            <div class="chips"><span class="chip hl">MS SQL Server</span><span class="chip">Oracle</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">Elasticsearch</span><span class="chip">RabbitMQ</span></div>
+          </div>
+          <div class="skill-box">
+            <h3>DevOps, tools &amp; AI</h3>
+            <div class="chips"><span class="chip">Docker</span><span class="chip">Azure</span><span class="chip">Azure DevOps</span><span class="chip">Dynatrace</span><span class="chip">Copilot</span><span class="chip">Cursor</span><span class="chip">MCP</span><span class="chip">Agile / Kanban</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <p class="eyebrow">// about</p>
+          <h2>From languages to code</h2>
+          <p>I studied Korean and Chinese at the University of Naples "L'Orientale", then switched to software through the Experis .NET Full Stack academy and Develhope's Java back-end course. I also took part in the Apple Foundation Program, designing an app from concept to SwiftUI prototype.</p>
+          <p>Outside of work I play guitar, video games and trading card games — which is how a game ended up being my side project.</p>
+        </div>
+        <ul class="facts">
+          <li><b>education</b>B.A. Eastern Languages &amp; Cultures — University of Naples "L'Orientale"</li>
+          <li><b>training</b>Experis .NET Full Stack · Develhope Java Back-End · Apple Foundation Program</li>
+          <li><b>languages</b>Italian (native) · English (C1) · Korean &amp; Chinese (A1)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <p class="eyebrow">// contact</p>
+      <h2>Let's talk</h2>
+      <p>Open to interesting conversations about back-end engineering, .NET and side projects.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:tommaso.tranchese.96@gmail.com">Send me an email</a>
+        <a class="btn" href="https://linkedin.com/in/tommaso-tranchese-806998197/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/TTranchese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="fine">© <span id="year">2026</span> Tommaso Tranchese</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement, btn = document.getElementById('theme');
+      try { var saved = localStorage.getItem('theme'); if (saved) root.setAttribute('data-theme', saved); } catch (e) {}
+      btn.addEventListener('click', function () {
+        var current = root.getAttribute('data-theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        var next = current === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
